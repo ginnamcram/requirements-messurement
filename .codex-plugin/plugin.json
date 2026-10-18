@@ -1,0 +1,39 @@
+{
+  "name": "requirements-messurement",
+  "version": "1.0.0",
+  "description": "Measure specification compliance against a branch diff: SCS, Deviation Rate, and Manual Intervention Rate.",
+  "author": {
+    "name": "ginnamcram",
+    "url": "https://github.com/ginnamcram"
+  },
+  "homepage": "https://github.com/ginnamcram/requirements-messurement",
+  "repository": "https://github.com/ginnamcram/requirements-messurement",
+  "license": "MIT",
+  "keywords": [
+    "requirements",
+    "specification",
+    "compliance",
+    "scs",
+    "code-review",
+    "spec-driven"
+  ],
+  "skills": "./skills/",
+  "hooks": {},
+  "interface": {
+    "displayName": "Requirements Messurement",
+    "shortDescription": "KPIs for spec vs implementation on your branch",
+    "longDescription": "Compare a specification document to the implementation introduced on the current branch. Reports Specification Compliance Score (SCS), Deviation Rate, and Manual Intervention Rate (MIR) as percentages.",
+    "developerName": "ginnamcram",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read"],
+    "defaultPrompt": [
+      "Run requirements-messurement on my spec against main.",
+      "Measure how well this branch matches the design spec."
+    ],
+    "websiteURL": "https://github.com/ginnamcram/requirements-messurement",
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

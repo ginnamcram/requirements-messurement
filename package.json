@@ -1,0 +1,21 @@
+{
+  "name": "requirements-messurement",
+  "version": "1.0.0",
+  "description": "Agent skill plugin: SCS, Deviation Rate, and Manual Intervention Rate vs a spec and branch diff",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "skills",
+    "requirements",
+    "specification",
+    "compliance"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ginnamcram/requirements-messurement.git"
+  },
+  "license": "MIT",
+  "pi": {
+    "skills": ["./skills"]
+  }
+}

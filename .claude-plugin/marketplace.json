@@ -1,0 +1,18 @@
+{
+  "name": "requirements-messurement",
+  "description": "Specification compliance metrics for agent-driven implementations",
+  "owner": {
+    "name": "ginnamcram"
+  },
+  "plugins": [
+    {
+      "name": "requirements-messurement",
+      "description": "Measure spec compliance (SCS), deviation rate, and manual intervention rate against a branch diff",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "ginnamcram"
+      }
+    }
+  ]
+}

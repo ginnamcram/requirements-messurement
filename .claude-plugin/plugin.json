@@ -1,0 +1,19 @@
+{
+  "name": "requirements-messurement",
+  "description": "Measure spec compliance (SCS), deviation rate, and manual intervention rate against a branch diff",
+  "version": "1.0.0",
+  "author": {
+    "name": "ginnamcram"
+  },
+  "homepage": "https://github.com/ginnamcram/requirements-messurement",
+  "repository": "https://github.com/ginnamcram/requirements-messurement",
+  "license": "MIT",
+  "keywords": [
+    "requirements",
+    "specification",
+    "compliance",
+    "scs",
+    "metrics",
+    "spec-driven"
+  ]
+}

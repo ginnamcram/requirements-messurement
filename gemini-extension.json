@@ -1,0 +1,6 @@
+{
+  "name": "requirements-messurement",
+  "description": "Measure specification compliance against a branch diff (SCS, Deviation Rate, MIR)",
+  "version": "1.0.0",
+  "contextFileName": "GEMINI.md"
+}
